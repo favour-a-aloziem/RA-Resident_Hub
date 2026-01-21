@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS residents (
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+first_name TEXT NOT NULL,
+last_name TEXT NOT NULL,
+hall TEXT NOT NULL,
+room_number TEXT NOT NULL,
+notes TEXT
+);
